@@ -289,7 +289,7 @@ function applyLanguage(lang) {
     // For userText
     const userTextDiv = document.getElementById("userText");
     if (translations[lang]) {
-        const placeholder = translations[lang]?.userText || translations["en"].userText;
+        const placeholder = "Hello, Apil Samrat";
         userTextDiv.dataset.placeholder = placeholder; // Update the placeholder in data attribute
         // Only set the text content if there's nothing in localStorage
         if (!localStorage.getItem("userText")) {

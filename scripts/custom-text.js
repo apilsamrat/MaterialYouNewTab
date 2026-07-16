@@ -33,26 +33,8 @@ document.addEventListener("DOMContentLoaded", () => {
         userTextDiv.textContent = storedValue;
     } else {
         // Fallback to the placeholder based on the selected language
-        const placeholder = userTextDiv.dataset.placeholder || translations["en"].userText; // Fallback to English
+        const placeholder = userTextDiv.dataset.placeholder || "Hello, Apil Samrat";
         userTextDiv.textContent = placeholder;
     }
 
-    // Handle input event
-    userTextDiv.addEventListener("input", function () {
-        localStorage.setItem("userText", userTextDiv.textContent);
-    });
-
-    // Remove placeholder text when the user starts editing
-    userTextDiv.addEventListener("click", function () {
-        if (userTextDiv.textContent === userTextDiv.dataset.placeholder) {
-            userTextDiv.textContent = "";  // Clear the placeholder when focused
-        }
-    });
-
-    // Restore placeholder if the user leaves the div empty after editing
-    userTextDiv.addEventListener("blur", function () {
-        if (userTextDiv.textContent === "") {
-            userTextDiv.textContent = userTextDiv.dataset.placeholder;  // Show the placeholder again if empty
-        }
-    });
 });
