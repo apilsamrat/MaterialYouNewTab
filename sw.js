@@ -9,7 +9,7 @@ const OFFLINE_URLS = [
 self.addEventListener('install', (event) => {
   self.skipWaiting();
   event.waitUntil(
-    caches.open(CACHE_NAME).then(cache => cache.addAll(OFFLINE_URLS)).catch(()=>{})
+    caches.open(CACHE_NAME).then(cache => cache.addAll(OFFLINE_URLS)).catch(() => { })
   );
 });
 
@@ -42,8 +42,8 @@ async function cacheFirst(request, event) {
   if (cached) {
     // background update
     event.waitUntil(fetch(request).then(resp => {
-      if (resp && resp.status === 200) caches.open(RUNTIME_CACHE).then(c=>c.put(request, resp.clone()));
-    }).catch(()=>{}));
+      if (resp && resp.status === 200) caches.open(RUNTIME_CACHE).then(c => c.put(request, resp.clone()));
+    }).catch(() => { }));
     return cached;
   }
   try {

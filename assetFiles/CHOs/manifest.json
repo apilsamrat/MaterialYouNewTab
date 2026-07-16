@@ -1,44 +1,19 @@
 {
   "files": [
     {
-      "name": "Computer System Architecture CHO.pdf",
+      "name": "Algorithm Design & Implementation.pdf",
       "type": "file",
-      "path": "assetFiles/CHOs/Computer System Architecture CHO.pdf"
+      "path": "assetFiles/CHOs/adi.pdf"
     },
     {
-      "name": "Data Structure Using Java CHO.pdf",
+      "name": "System Design.pdf",
       "type": "file",
-      "path": "assetFiles/CHOs/Data Structure Using Java CHO.pdf"
+      "path": "assetFiles/CHOs/sd.pdf"
     },
     {
-      "name": "Disaster Management CHO.pdf",
+      "name": "Numerical Aptitude and Logical Reasoning.pdf",
       "type": "file",
-      "path": "assetFiles/CHOs/Disaster Management CHO.pdf"
-    },
-    {
-      "name": "Environmental Science CHO.pdf",
-      "type": "file",
-      "path": "assetFiles/CHOs/Environmental Sciences CHO.pdf"
-    },
-    {
-      "name": "Frontend Frameworks and Libraries CHO.pdf",
-      "type": "file",
-      "path": "assetFiles/CHOs/Front-end Frameworks and Libraries CHO.pdf"
-    },
-    {
-      "name": "Integrated Project II CHO.pdf",
-      "type": "file",
-      "path": "assetFiles/CHOs/Integrated Project II CHO.pdf"
-    },
-    {
-      "name": "Machine Learning Systems for Real World CHO.pdf",
-      "type": "file",
-      "path": "assetFiles/CHOs/Machine Learning Systems for Real World CHO.pdf"
-    },
-    {
-      "name": "Object Oriented Software Engineering CHO.pdf",
-      "type": "file",
-      "path": "assetFiles/CHOs/Object Oriented Software Engineering CHO.pdf"
+      "path": "assetFiles/CHOs/nalr.pdf"
     }
   ]
 }
