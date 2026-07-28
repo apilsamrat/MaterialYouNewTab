@@ -14,6 +14,16 @@
       "name": "Numerical Aptitude and Logical Reasoning.pdf",
       "type": "file",
       "path": "assetFiles/CHOs/nalr.pdf"
+    },
+    {
+      "name": "Information Security and Legal Compliance.pdf",
+      "type": "file",
+      "path": "assetFiles/CHOs/islc.pdf"
+    },
+    {
+      "name": "Network Security and Cryptography.pdf",
+      "type": "file",
+      "path": "assetFiles/CHOs/nsc.pdf"
     }
   ]
 }
