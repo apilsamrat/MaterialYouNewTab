@@ -24,6 +24,11 @@
       "name": "Network Security and Cryptography.pdf",
       "type": "file",
       "path": "assetFiles/CHOs/nsc.pdf"
+    },
+    {
+      "name": "System Hardening and Design Security.pdf",
+      "type": "file",
+      "path": "assetFiles/CHOs/shds.pdf"
     }
   ]
 }
