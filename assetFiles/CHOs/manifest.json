@@ -6,6 +6,11 @@
       "path": "assetFiles/CHOs/adi.pdf"
     },
     {
+      "name": "ADI Cybersecurity Syllabus.pdf",
+      "type": "file",
+      "path": "assetFiles/CHOs/ADI-UPDATED.pdf"
+    },
+    {
       "name": "System Design.pdf",
       "type": "file",
       "path": "assetFiles/CHOs/sd.pdf"
